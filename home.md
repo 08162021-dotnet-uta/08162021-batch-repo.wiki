@@ -14,7 +14,7 @@ You have free range on the products that can be sold in the store.
 
 ## MVP
 
-- a customer should be able to view and select a store location
+- a customer should be able to view set of store locations and select one
 - a customer should be able to view available products to purchase
 - a customer should be able to purchase at least 1 product
 - a customer should be able to view past purchases
