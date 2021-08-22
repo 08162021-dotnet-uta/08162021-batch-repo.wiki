@@ -1,4 +1,4 @@
-# Project 0 - Store Application
+# P0 - Store Application
 
 You are in charge of building a console-based Store Application.
 You have free range on the products that can be sold in the store.
@@ -15,7 +15,7 @@ You have free range on the products that can be sold in the store.
 - Serilog
 - xUnit
 
-## MVP
+## Minimum Viable Product (MVP)
 
 - a customer should be able to view set of store locations and select one (2pts)
 - a customer should be able to view available products to purchase (2pts)
@@ -60,8 +60,8 @@ The application is anchored around the Customer, Product, Order, Store objects.
 
 ## Architecture
 
-### StoreApplication (solution - _sln_ template)
-- Client (library - _classlib_ template)
-- Domain (library - _classlib_ template)
-- Storage (library - _classlib_ template)
-- Testing (unit testing - _xunit_ template)
+- StoreApplication (solution - _sln_ template)
+  + Client (library - _classlib_ template)
+  + Domain (library - _classlib_ template)
+  + Storage (library - _classlib_ template)
+  + Testing (unit testing - _xunit_ template)
