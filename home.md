@@ -61,7 +61,7 @@ The application is anchored around the Customer, Product, Order, Store objects.
 ## Architecture
 
 - StoreApplication (solution - _sln_ template)
-  + Client (library - _classlib_ template)
+  + Client (executable - _console_ template)
   + Domain (library - _classlib_ template)
   + Storage (library - _classlib_ template)
   + Testing (unit testing - _xunit_ template)
