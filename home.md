@@ -14,6 +14,8 @@ You have free range on the products that can be sold in the store.
 - Coverlet
 - Serilog
 - xUnit
+- Entity Framework Core
+- XmlSerializer
 
 ## Minimum Viable Product (MVP)
 
@@ -23,7 +25,7 @@ You have free range on the products that can be sold in the store.
 - a customer should be able to view past purchase (__2pts__)
 - a store should be able to view past purchases (__2pts__)
 - a solution containing 4 projects (Client, Domain, Storage, Testing) should be implemented (__10pts__)
-- a test coverage of at least 50% should be implemented (__10pts__)
+- a test coverage of at least 30% should be implemented (__10pts__)
 - a data storage with serialization should be implemented (__10pts__)
 - a runtime monitoring with logging should be implemented (__10pts__)
 
