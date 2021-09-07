@@ -53,8 +53,7 @@ Put thought into following SOLID principles. I will be looking for modularizatio
 * has a description, price, quantity available, etc.
 ### user interface 
 * HTML, CSS, and JavaScript pages that utilize a ASP.NET Core WebAPI
-* separate request processing and presentation concerns with MVC pattern 
-* customize the styling using stylesheets 
+* separate request processing and presentation concerns with Repository pattern 
 * keep CodeNamesLikeThis (Pascal or Camel-case) out of the visible UI.
 ### data access
 * contained in separate class library project
