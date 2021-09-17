@@ -56,7 +56,7 @@ You will need to create a project proposal and submit it to your trainer for app
 * Section 5 - List at least 3 stretch goals.
 * Section 6 - Create and paste in a screenshot of a User Interaction Model along with a link if you've designed it elsewhere.
   * https://boxesandarrows.com/interaction-modeling/
-* The database model must be at least as complicated as p1. (e.g. Number of tables, Entity-Relationship complexity) 
+* Section 7 - The database model must be at least as complicated as p1. (e.g. Number of tables, Entity-Relationship complexity) 
 * Project functionality must be at least as complex as Project 1.
 * The production version of your application must be in a repo in the Batch GitHub Organization.
 * Your CI/CD pipeline must be triggered by the Batch organization repo.
